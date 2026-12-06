@@ -20,7 +20,7 @@
 ### 💻 Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,postgres" alt="C, C++, Java, Python" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py" alt="C, C++, Java, Python" />
 </p>
 
 ### 🛠️ Tools
